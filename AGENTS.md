@@ -1,4 +1,4 @@
-# AGENTS.md — working rules for @louisremi/dsh-shodh-memory
+# AGENTS.md — working rules for @dsh-software-factory/dsh-shodh-memory
 
 Instructions for coding agents (and humans) working in this repository.
 Read this before changing anything.
@@ -114,7 +114,7 @@ same rules as everything else above: they get reviewed by CI, never pushed.
 
 Releases are automated: pushing a `v*` tag creates the GitHub release with
 generated notes from the commits since the last tag, and the release is
-published to npm by CI under the `@louisremi` scope, via Trusted Publishing
+published to npm by CI under the `@dsh-software-factory` scope, via Trusted Publishing
 (OIDC). The tag must match the `package.json` version — CI enforces it — so
 cut a release by bumping the version through a PR, then tagging. Do not
 hand-roll `npm publish` from a laptop.

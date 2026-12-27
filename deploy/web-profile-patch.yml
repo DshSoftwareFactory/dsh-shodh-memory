@@ -15,7 +15,7 @@
 # it does not deep-merge. So every field you want kept must be restated here;
 # anything omitted falls back to the plugin's own normalizeConfig() defaults in
 # src/config.js, not to the bundle's values. See the bundle layer in
-# '@louisremi/dsh-shodh-memory'/cordis.patch.yml for what each field does.
+# '@dsh-software-factory/dsh-shodh-memory'/cordis.patch.yml for what each field does.
 #
 # The API key is read from the SHODH_API_KEY env var (set in the DSH
 # container's environment, ideally from a .env file). `apiKeyEnv` names that

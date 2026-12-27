@@ -24,7 +24,7 @@
         chmod 700 /shodh-data
 
   # shodh-memory, the persistent memory server backing the
-  # `@louisremi/dsh-shodh-memory` plugin running in DSH.
+  # `@dsh-software-factory/dsh-shodh-memory` plugin running in DSH.
   #
   # Native plugin, not MCP: shodh's own MCP surface exposes 51 tool definitions
   # (~7.5k tokens of standing context on every request). The dsh plugin talks to
