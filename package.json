@@ -69,13 +69,13 @@
     }
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.15",
+    "@biomejs/biome": "^2.6.12",
     "@deepseek-ai/cordis": "4.2.1",
     "@deepseek-ai/dsh-client-ui-sidebar-right": "0.2.2-rc.5",
     "@deepseek-ai/dsh-client-ui-theme": "0.2.2-rc.5",
     "@deepseek-ai/dsh-llm": "0.2.0-rc.2",
     "@deepseek-ai/dsh-tools": "0.2.0-rc.2",
     "@types/node": "^26.6.5",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
