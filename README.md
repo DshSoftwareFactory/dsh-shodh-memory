@@ -1,4 +1,4 @@
-# @louisremi/dsh-shodh-memory
+# @dsh-software-factory/dsh-shodh-memory
 
 Persistent memory for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness),
 powered by [**shodh-memory**](https://github.com/varun29ankuS/shodh-memory) —
@@ -11,10 +11,10 @@ window**.
 > [varun29ankuS/shodh-memory](https://github.com/varun29ankuS/shodh-memory) —
 > see [Credits](#credits).
 
-**Install:** `dsh plugin --profile web add @louisremi/dsh-shodh-memory`
-(published to npm — [registry](https://www.npmjs.com/package/@louisremi/dsh-shodh-memory))
+**Install:** `dsh plugin --profile web add @dsh-software-factory/dsh-shodh-memory`
+(published to npm — [registry](https://www.npmjs.com/package/@dsh-software-factory/dsh-shodh-memory))
 
-![A DSH session that saves, edits and recalls a memory, with the shodh TUI open in the right panel](https://raw.githubusercontent.com/louisremi/dsh-shodh-memory/main/docs/screenshot.png)
+![A DSH session that saves, edits and recalls a memory, with the shodh TUI open in the right panel](https://raw.githubusercontent.com/DshSoftwareFactory/dsh-shodh-memory/main/docs/screenshot.png)
 
 *Left: a session saves a fact, replaces it on request, and recalls it later from
 memory. Right: `/shodh tui` shows the same memories being created, retrieved and
@@ -254,10 +254,10 @@ that's already loaded.
 
 ### The easy way — install from npm
 
-The plugin is published to npm as **`@louisremi/dsh-shodh-memory`**. One command:
+The plugin is published to npm as **`@dsh-software-factory/dsh-shodh-memory`**. One command:
 
 ```bash
-dsh plugin --profile web add @louisremi/dsh-shodh-memory
+dsh plugin --profile web add @dsh-software-factory/dsh-shodh-memory
 ```
 
 That's it. `dsh plugin add` installs the package into your profile's
@@ -269,13 +269,24 @@ the prompt section all come along. No build step, no manual wiring.
 Update to the latest version later with:
 
 ```bash
-dsh plugin --profile web update @louisremi/dsh-shodh-memory
+dsh plugin --profile web update @dsh-software-factory/dsh-shodh-memory
 ```
 
 The plugin has **no runtime dependencies**, so the install pulls in nothing
 beyond the package itself.
 
 ---
+
+### Coming from `@louisremi/dsh-shodh-memory`
+
+The package had that name up to 0.3.1. Replace it instead of adding the new one next to it, which would load the plugin twice:
+
+```sh
+dsh plugin --profile web remove @louisremi/dsh-shodh-memory
+dsh plugin --profile web add @dsh-software-factory/dsh-shodh-memory
+```
+
+Then restart the Harness. The plugin's id in `cordis.patch.yml` is unchanged, so your settings still apply.
 
 ### Full setup (first time)
 
@@ -335,7 +346,7 @@ export SHODH_API_KEY=<key from shodh init>
 #### 3. Add the plugin to your profile
 
 ```bash
-dsh plugin --profile web add @louisremi/dsh-shodh-memory
+dsh plugin --profile web add @dsh-software-factory/dsh-shodh-memory
 ```
 
 From a local checkout (for development, instead of the npm package):
@@ -695,7 +706,7 @@ since the previous tag, and publishes it to npm with provenance attestation
 through npm Trusted Publishing (OIDC) — no `NPM_TOKEN` secret. The whole
 pipeline is one workflow, `.github/workflows/publish.yml`: npm Trusted
 Publishing authorizes a workflow *filename*, and
-`@louisremi/dsh-shodh-memory` is registered for `publish.yml`, so renaming
+`@dsh-software-factory/dsh-shodh-memory` is registered for `publish.yml`, so renaming
 that file breaks publishing. The publish job refuses a tag that does not match
 `package.json` and skips a version already on the registry, so re-running it is
 safe. Never publish from a laptop. If publication fails after the release is

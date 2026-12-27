@@ -1,5 +1,5 @@
 /**
- * Browser half of @louisremi/dsh-shodh-memory: a "Shodh memory" card on the
+ * Browser half of @dsh-software-factory/dsh-shodh-memory: a "Shodh memory" card on the
  * right panel's start page. Clicking it runs `/shodh tui` for the session,
  * exactly as typing it would; the Host then opens the TUI in a terminal tab.
  * The command's reply (which profile to pick, or why it failed) is shown on
@@ -12,7 +12,7 @@
  * only `react`, a baseline module.
  */
 (function register(root) {
-  const PACKAGE = '@louisremi/dsh-shodh-memory';
+  const PACKAGE = '@dsh-software-factory/dsh-shodh-memory';
   /** Tab-type identity; the guide card registers under the same key. */
   const TYPE_ID = `${PACKAGE}/tui`;
   const KIND = 'shodh-tui';

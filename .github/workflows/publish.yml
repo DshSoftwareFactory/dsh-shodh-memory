@@ -1,7 +1,7 @@
 name: Release
 
 # ONE publishing workflow, deliberately. npm Trusted Publishing binds an OIDC
-# identity to a workflow *filename*: `@louisremi/dsh-shodh-memory` is
+# identity to a workflow *filename*: `@dsh-software-factory/dsh-shodh-memory` is
 # registered on npmjs.com for `publish.yml`, so a publish job in another file
 # gets npm's generic 404 on PUT. Keep every path that publishes in this file,
 # and keep the filename — renaming it silently breaks releases.
